@@ -1,13 +1,11 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { ChatProvider } from './context/ChatContext';
+import { BrowserRouter } from "react-router-dom";
 import { RoomProvider } from './context/RoomContext';
 import { UserProvider } from "./context/UserContext";
 // @ts-ignore CSS is loaded by the app's bundler; TypeScript has no declaration for it.
 import './index.css';
-import { Home } from "./pages/Home";
-import { Room } from "./pages/Room";
+import { AppRoutes } from "./routes";
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(
@@ -19,10 +17,7 @@ root.render(
     <BrowserRouter>
       <UserProvider>
         <RoomProvider>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/room/:id" element={<ChatProvider><Room /></ChatProvider>} />
-          </Routes>
+          <AppRoutes />
         </RoomProvider>
       </UserProvider>
     </BrowserRouter>

@@ -1,5 +1,5 @@
 import { MicrophoneIcon, VideoCameraIcon } from "@heroicons/react/24/outline";
-import { ControlButton } from "./common/ControlButton";
+import { ControlButton } from "../common/ControlButton";
 
 interface MediaControlsProps {
   micOn: boolean;

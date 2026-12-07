@@ -1,8 +1,9 @@
 import { LockClosedIcon, PlusIcon } from "@heroicons/react/24/outline";
 import { SubmitEvent, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { ws } from "../ws";
-import { Button } from "./common/Button";
+import { paths } from "../../routes/paths";
+import { ws } from "../../ws";
+import { Button } from "../common/Button";
 
 export const Join = () => {
   const navigate = useNavigate();
@@ -16,7 +17,7 @@ export const Join = () => {
     e.preventDefault();
     // Accept either a bare code or a full invite link.
     const value = code.trim().split("/").filter(Boolean).pop();
-    if (value) navigate(`/room/${value}`);
+    if (value) navigate(paths.room(value));
   };
 
   return (

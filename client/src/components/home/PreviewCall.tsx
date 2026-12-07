@@ -1,5 +1,5 @@
 import { MicrophoneIcon, PhoneXMarkIcon, VideoCameraIcon } from "@heroicons/react/24/outline";
-import { Avatar, hashIndex, tilePalettes } from "../Avatar";
+import { Avatar, hashIndex, tilePalettes } from "../common/Avatar";
 
 const previewTiles = [
   { name: "Ana", label: "Ana" },

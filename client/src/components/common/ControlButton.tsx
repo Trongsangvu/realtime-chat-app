@@ -5,9 +5,7 @@ interface ControlButtonProps {
   children: React.ReactNode;
   label: string;
   testId?: string;
-  /** Highlighted (e.g. sharing / chat open). */
   active?: boolean;
-  /** Draws a strike-through, e.g. mic muted. */
   off?: boolean;
   danger?: boolean;
 }

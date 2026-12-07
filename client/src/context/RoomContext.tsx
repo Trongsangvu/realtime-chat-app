@@ -3,6 +3,7 @@ import { createContext, ReactNode, useContext, useEffect, useReducer, useRef, us
 import { useNavigate } from "react-router-dom";
 import { addAllPeersAction, addPeerNameAction, addPeerStreamAction, removePeerStreamAction } from "../reducers/peerActions";
 import { peersReducer, PeerState } from "../reducers/peerReducer";
+import { paths } from "../routes/paths";
 import { IPeer } from "../types/peer";
 import { ws } from "../ws";
 import { UserContext } from "./UserContext";
@@ -70,7 +71,7 @@ export const RoomProvider = ({ children }: ChildProps) => {
   const [roomId, setRoomId] = useState("");
 
   const enterRoom = ({ roomId }: { roomId: "string"; }) => {
-    navigate(`/room/${roomId}`);
+    navigate(paths.room(roomId));
   };
 
   const peerConnectionsRef = useRef<Map<string, RTCPeerConnection>>(new Map());

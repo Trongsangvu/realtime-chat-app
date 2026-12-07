@@ -1,4 +1,4 @@
-import { Join } from "../Join";
+import { Join } from "./Join";
 
 export const HomeHero = () => (
   <section>

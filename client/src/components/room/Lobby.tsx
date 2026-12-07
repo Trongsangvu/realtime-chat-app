@@ -1,10 +1,11 @@
 import { ArrowLeftIcon, ClipboardIcon } from "@heroicons/react/24/outline";
 import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
-import { NameInput } from "../common/name";
-import { UserContext } from "../context/UserContext";
-import { Avatar } from "./Avatar";
-import { Button } from "./common/Button";
+import { NameInput } from "../../common/name";
+import { UserContext } from "../../context/UserContext";
+import { routes } from "../../routes/paths";
+import { Avatar } from "../common/Avatar";
+import { Button } from "../common/Button";
 import { MediaControls } from "./MediaControls";
 import { VideoPlayer } from "./VideoPlayer";
 
@@ -47,7 +48,7 @@ export const Lobby = ({
     <div className="mx-auto flex min-h-screen max-w-6xl flex-col px-6 py-6">
       <header className="relative flex items-center justify-center">
         <Link
-          to="/"
+          to={routes.home}
           className="absolute left-0 flex items-center gap-1 text-xs text-brand-600 hover:underline"
         >
           <ArrowLeftIcon className="h-3 w-3" /> Back
