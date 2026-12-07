@@ -2,12 +2,12 @@ import { ArrowLeftIcon, CheckIcon, ClipboardIcon } from "@heroicons/react/24/out
 import classNames from "classnames";
 import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
-import { NameInput } from "../../common/name";
 import { UserContext } from "../../context/UserContext";
 import { routes } from "../../routes/paths";
 import { Avatar } from "../common/Avatar";
 import { Button } from "../common/Button";
 import { Logo } from "../common/Logo";
+import { NameInput } from "../common/name";
 import { MediaControls } from "./MediaControls";
 import { VideoPlayer } from "./VideoPlayer";
 
