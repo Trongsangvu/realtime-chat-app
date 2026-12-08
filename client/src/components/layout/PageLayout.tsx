@@ -6,7 +6,7 @@ import { HomeHeader } from "../home/HomeHeader";
 type Props = { title: string; intro: string; children: ReactNode };
 
 export const PageLayout = ({ title, intro, children }: Props) => (
-  <div className="mx-auto flex min-h-screen max-w-3xl flex-col px-6 py-6">
+  <div className="mx-auto flex min-h-screen max-w-6xl flex-col px-6 py-6">
     <HomeHeader />
     <main className="flex-1 py-12">
       <h1 className="font-display text-4xl font-bold md:text-5xl">{title}</h1>
